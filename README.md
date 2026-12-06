@@ -1,44 +1,38 @@
 # 👋 Hey, I'm Dishanth Jain!
 
-### 💻 Computer Science Engineering Student | Aspiring Software Engineer | AI Enthusiast
+### 💻 Computer Science Engineering Student | Software Developer | Startup Founder
 
-Welcome to my GitHub profile! I'm a Computer Science Engineering student at **Sahyadri College of Engineering**, passionate about software development, artificial intelligence, and building projects that solve real-world problems.
+Welcome to my GitHub profile! I'm a 3rd-year Computer Science Engineering student at **Sahyadri College of Engineering & Management**, passionate about building software, exploring emerging technologies, and turning ideas into real-world solutions.
 
-- 🎓 Pursuing Computer Science Engineering at Sahyadri
-- 🚀 Co-building **Mindrix AI** — exploring AI-powered solutions
-- 💡 Interested in software engineering, AI, cloud computing, and full-stack development
-- 🌱 Currently strengthening my skills in C, Python, JavaScript, and problem-solving
-- 🎯 Goal: Become a skilled software engineer and work on impactful technology
-- ⚡ Motto: *Time is precious. Waste it wisely.*
+- 🎓 Pursuing Computer Science Engineering at Sahyadri College of Engineering & Management
+- 🚀 Founder of **[Brewo](https://brewo.in)** — Building my startup venture.
+- 🌟 Google Student Ambassador 2026
+- 💡 Interested in Software Engineering, AI, Full-Stack Development, and Cloud Computing
+- 🌱 Currently improving my development skills and building practical projects
+- 🎯 Goal: Build impactful products and become a skilled software engineer
+- ⚡ Motto: *Think. Build. Iterate. Repeat.*
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/dishanth-jain-86a172381/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://dishanthjainportfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://instagram.com/dishanth_jain">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="mailto:dishanthjain07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dishanth-jain-86a172381/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dishanthjainportfolio.netlify.app/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dishanth_jain)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dishanthjain07@gmail.com)
+[![Brewo](https://img.shields.io/badge/Brewo-Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://brewo.in)
 
 ---
 
 ## 🚀 Featured Initiative
 
-### 🧠 Mindrix AI
+### ☕ Brewo
 
-Working with a friend on **Mindrix AI**, an initiative focused on exploring AI-powered solutions and building useful digital experiences.
+**Founder | Startup**
 
-🔗 **Explore the project:** [Mindrix AI](https://adaptive-ai-presence.lovable.app/)
+Building **Brewo**, my startup venture, with a focus on turning ideas into useful digital products and creating meaningful solutions.
+
+🌐 **Explore:** [brewo.in](https://brewo.in)
 
 ---
 
@@ -46,17 +40,27 @@ Working with a friend on **Mindrix AI**, an initiative focused on exploring AI-p
 
 ### 💻 Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,python,js" alt="C, Python, JavaScript"/>
-</p>
+![C](https://skillicons.dev/icons?i=c)
+![C++](https://skillicons.dev/icons?i=cpp)
+![Python](https://skillicons.dev/icons?i=python)
+![JavaScript](https://skillicons.dev/icons?i=js)
 
 ### 🌐 Development, Databases & Cloud
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,sqlite,mysql,firebase,gcp,git,github,vscode" alt="Development technologies and tools"/>
-</p>
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+![React](https://skillicons.dev/icons?i=react)
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![Express](https://skillicons.dev/icons?i=express)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![Firebase](https://skillicons.dev/icons?i=firebase)
+![GCP](https://skillicons.dev/icons?i=gcp)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
 
-*Some technologies above represent areas to explore or learn; they aren't necessarily all technologies used in completed projects.*
+*Some technologies represent areas I'm exploring and learning, not necessarily technologies used in every completed project.*
 
 ---
 
@@ -64,11 +68,15 @@ Working with a friend on **Mindrix AI**, an initiative focused on exploring AI-p
 
 I enjoy turning ideas into working applications and learning through hands-on development.
 
-| Project | Description |
+| **Project** | **Description** |
 |---|---|
-| 🛡️ Warranty Vault | A project focused on organizing warranty information and related documents. |
-| 🐾 VetStock | A project exploring veterinary inventory management. |
-| 🧠 Mindrix AI | An AI-focused initiative built with a friend. |
+| 🌌 [TARAV](https://tarav.vercel.app/) | Astronomy-focused web experience. |
+| 💰 [WalletNeo](https://walletneo.netlify.app/) | Expense tracking and personal finance management. |
+| 🛡️ [WarrantyVault](https://github.com/dishanthjain/WarrantyVault) | Warranty and document management application. |
+| 🐾 VetStock | Veterinary inventory management system. |
+| 🌧️ [Wayanad Landslide Prediction](https://ai-landslide-susceptibility.vercel.app/) | Machine learning-based landslide susceptibility analysis. |
+| 🏃 [V-Fit](https://vfitindia.vercel.app/) | Fitness-focused digital platform. |
+| ☁️ Cloud-Based File Storage System | Academic project exploring cloud-based file storage. |
 
 **Explore more:** [View all my repositories →](https://github.com/dishanthjain?tab=repositories)
 
@@ -76,34 +84,38 @@ I enjoy turning ideas into working applications and learning through hands-on de
 
 ## 📊 GitHub Statistics
 
-<p>
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=dishanthjain&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dishanthjain&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dishanthjain&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dishanthjain&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
-<p>
-  <img src="https://streak-stats.demolab.com?user=dishanthjain&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dishanthjain&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
 ## 🏆 Achievements & Certifications
 
-I'm continuously learning through technical courses, certifications, and hands-on projects.
+I'm continuously learning through technical programs, certifications, and hands-on experiences.
 
-- 📚 Exploring cloud computing and artificial intelligence
-- 🧩 Improving programming and problem-solving skills
-- 🚀 Building projects to strengthen practical development experience
-
-🔗 [Explore my GitHub repositories](https://github.com/dishanthjain?tab=repositories)
+- 🌟 Google Student Ambassador 2026
+- 🤖 IBM SkillsBuild – AI Fundamentals
+- 🧠 Infosys – Applied Generative AI Certification
+- 💻 Infosys – Associate in IT Foundation Skills (Python)
+- 🏅 Microsoft & LinkedIn – Career Essentials in Generative AI
+- 🚀 Adobe India Hackathon – Round 1 Participation
+- 🔌 Embedded Electronics Bootcamp – ESP32 & PlatformIO
 
 ---
 
 ## 🤝 Let's Build Something!
 
-I'm interested in connecting with developers, collaborating on projects, exploring AI, and learning from the developer community.
+I'm interested in connecting with developers, founders, and people passionate about technology.
 
-**Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/dishanth-jain-86a172381/) or explore my [projects on GitHub](https://github.com/dishanthjain?tab=repositories).**
+Always open to exploring new ideas, collaborating on projects, and building something meaningful.
+
+**Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/dishanth-jain-86a172381/) or explore my [GitHub repositories](https://github.com/dishanthjain?tab=repositories).**
 
 ---
 
